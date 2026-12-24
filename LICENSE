@@ -1,0 +1,34 @@
+Aster License
+Copyright (c) 2026 Kitnexis. All rights reserved.
+
+This license covers Aster Admin, Aster Warning and Aster Chat ("the Software").
+
+You MAY:
+  1. Download the Software and run it on any Garry's Mod server, for free,
+     including public and commercial servers.
+  2. Change the Software for use on your own server(s).
+  3. Read and study the source code.
+
+You may NOT, without written permission from the copyright holder:
+  4. Upload, publish, share or sell the Software, changed or unchanged, in
+     whole or in part. This includes the Steam Workshop, GitHub (other than
+     GitHub's own fork button), other websites, Discord and addon packs.
+  5. Release changed versions, or present a changed version as the official
+     Software.
+  6. Use the names "Aster Admin", "Aster Warning" or "Aster Chat" for other
+     projects.
+
+You must:
+  7. Keep this license and the copyright notice in every copy.
+
+Official releases are only the ones on the copyright holder's Steam Workshop
+page and GitHub account (https://github.com/Kitnexis). Copies from anywhere else
+are not official and may be unsafe.
+
+Want to contribute a fix or idea? Open an issue or pull request on the official
+GitHub repository. By sending a contribution you agree that it may be used in
+the Software under this license.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.

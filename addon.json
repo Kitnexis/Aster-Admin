@@ -1,0 +1,6 @@
+{
+	"title": "Aster Admin",
+	"type": "ServerContent",
+	"tags": ["roleplay", "fun"],
+	"ignore": ["*.psd", "*.vcproj", "*.svn*", "*.git*", "*.md", "*.txt", "*.bak", "Thumbs.db", "desktop.ini"]
+}
